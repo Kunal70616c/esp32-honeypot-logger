@@ -205,3 +205,14 @@ esp32-honeypot-logger/
     ├── test_trigger.py         # Cross-platform Python socket probe script
     └── test_trigger.ps1        # Windows PowerShell socket probe script
 ```
+---
+
+## Author & Contact
+
+**Kunal Pal**
+
+* **GitHub:** [@Kunal70616c](https://github.com/Kunal70616c/)
+* **LinkedIn:** [linkedin.com/in/kunal70616c](https://www.linkedin.com/in/kunal70616c/)
+* **Email:** `kunal.cs.dev@outlook.com`
+
+Feel free to open an issue or reach out if you have questions or suggestions for improving this project!
